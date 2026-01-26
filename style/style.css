@@ -1,0 +1,20 @@
+@import url(font-awesome.min.css);
+@font-face {
+  font-family: "raleway";
+  src: url(../fonts/Raleway/Raleway-VariableFont_wght.ttf);
+}
+
+* {
+  margin: 0;
+}
+body {
+  font-family: "raleway", Arial, Helvetica, sans-serif;
+
+  background: #19191b;
+  color: #fff;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
