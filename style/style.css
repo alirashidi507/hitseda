@@ -8,6 +8,7 @@
   margin: 0;
 }
 body {
+  direction: rtl;
   font-family: "raleway", Arial, Helvetica, sans-serif;
 
   background: #19191b;
@@ -17,4 +18,37 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-direction: row;
+  overflow-x: hidden;
+}
+.logo {
+  width: 2rem;
+}
+
+a {
+  color: #fff;
+  text-decoration: none;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: ;
+}
+.menu-ul {
+  list-style-type: none;
+  display: flex;
+  flex-direction: row;
+}
+.menu-li {
+  display: none;
+  float: right;
+  /* display: flex; */
+  flex-direction: column;
+}
+.menu-ultli {
+  list-style-type: none;
+  display: flex;
+  flex-direction: row;
+  overflow: hidden;
 }
