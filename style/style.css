@@ -4,13 +4,19 @@
   src: url(../fonts/Raleway/Raleway-VariableFont_wght.ttf);
 }
 
-* {
+*,
+*::after,
+*::before {
   margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+img {
+  max-width: 100%;
 }
 body {
   direction: rtl;
   font-family: "raleway", Arial, Helvetica, sans-serif;
-
   background: #19191b;
   color: #fff;
 }
@@ -19,10 +25,21 @@ header {
   justify-content: space-between;
   align-items: center;
   flex-direction: row;
-  overflow-x: hidden;
+  margin: 1rem 10rem;
+  border-bottom: 1px solid #2a2a2a;
+  z-index: 0;
+}
+.bottom-logo {
+  position: absolute;
+  z-index: 7;
+  height: 5px;
+  width: 185px;
+  background-color: rgba(184, 4, 4, 0.495);
+  margin-bottom: -70px;
 }
 .logo {
-  width: 2rem;
+  width: 12rem;
+  position: relative;
 }
 
 a {
@@ -33,7 +50,7 @@ nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: ;
+  gap: 25px;
 }
 .menu-ul {
   list-style-type: none;
@@ -51,4 +68,50 @@ nav {
   display: flex;
   flex-direction: row;
   overflow: hidden;
+}
+.menu-div {
+}
+.header-left {
+  width: 200px;
+  height: 30px;
+  background-color: aqua;
+}
+/* -----------------------------------------------------------end header */
+main {
+  margin: 2rem 10rem;
+}
+.box-titr {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.box-right {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-direction: row;
+}
+
+.all-more {
+  border: 1px solid black;
+  border-radius: 20px;
+  padding: 5px 20px;
+  gap: 2rem;
+}
+.all-box {
+  display: flex;
+  gap: 20px;
+  justify-content: space-around;
+  align-items: center;
+}
+.box {
+  width: 10rem;
+  margin-top: 30px;
+  padding:;
+}
+.box img {
+  border-radius: 15px;
+}
+.box div {
+  padding-right: 20px;
 }
