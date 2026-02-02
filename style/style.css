@@ -1,12 +1,7 @@
-@import url(font-awesome.min.css);
-@font-face {
-  font-family: "raleway";
-  src: url(../fonts/Raleway/Raleway-VariableFont_wght.ttf);
-}
+@import url(../fonts/font-awesome-4/font-awesome.min.css);
 
-*,
-*::after,
-*::before {
+*, *: : after,
+  *: : before {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -80,6 +75,10 @@ nav {
 main {
   margin: 2rem 10rem;
 }
+.conte-one {
+  border-bottom: 1px solid #2a2a2a;
+  padding-bottom: 50px;
+}
 .box-titr {
   display: flex;
   justify-content: space-between;
@@ -114,4 +113,8 @@ main {
 }
 .box div {
   padding-right: 20px;
+}
+/* ---------------------------------------------------------پایان بخش ویژه */
+.conte-wto {
+  padding-top: 50px;
 }
